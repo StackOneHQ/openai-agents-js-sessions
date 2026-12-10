@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/StackOneHQ/openai-agents-js-sessions/compare/openai-agents-js-sessions-v0.4.1...openai-agents-js-sessions-v0.4.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** bump vite to 8.3.7 ([#53](https://github.com/StackOneHQ/openai-agents-js-sessions/issues/53)) ([ab744cc](https://github.com/StackOneHQ/openai-agents-js-sessions/commit/ab744ccf813b5003dcb8c5fd31722a6da2f82d44))
+
 ## [0.4.1](https://github.com/StackOneHQ/openai-agents-js-sessions/compare/openai-agents-js-sessions-v0.4.0...openai-agents-js-sessions-v0.4.1) (2026-01-31)
 
 
